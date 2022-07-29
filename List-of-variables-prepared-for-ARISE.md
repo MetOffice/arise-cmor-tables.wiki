@@ -1,4 +1,8 @@
 # List of variables prepared
+
+<MIP table name>/<variable name>
+
+See https://matthew-mizielinski.github.io/arise-cmor-tables/mip_table_viewer_ARISE.html  for the definition of each variable
 ```
 3hr/clt
 3hr/hfls
