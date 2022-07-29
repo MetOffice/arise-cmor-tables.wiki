@@ -1,6 +1,6 @@
 # List of variables prepared
 
-<MIP table name>/<variable name>
+Format used below are the`<MIP table name>/<variable name>` combination used for CMIP6
 
 See https://matthew-mizielinski.github.io/arise-cmor-tables/mip_table_viewer_ARISE.html  for the definition of each variable
 ```
