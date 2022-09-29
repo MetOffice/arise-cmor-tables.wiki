@@ -2,7 +2,7 @@
 
 Format used below are the`<MIP table name>/<variable name>` combination used for CMIP6
 
-See https://matthew-mizielinski.github.io/arise-cmor-tables/mip_table_viewer_ARISE.html  for the definition of each variable
+See https://metoffice.github.io/arise-cmor-tables/mip_table_viewer_ARISE.html  for the definition of each variable
 ```
 3hr/clt
 3hr/hfls
