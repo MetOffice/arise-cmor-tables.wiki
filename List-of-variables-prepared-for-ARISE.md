@@ -116,12 +116,6 @@ CFmon/tnt
 CFmon/tntc
 CFmon/tntr
 CFmon/tntscpbl
-command/r1
-command/r2
-command/r3
-command/r4
-command/r8
-commands/fix
 day/clt
 day/hfls
 day/hfss
